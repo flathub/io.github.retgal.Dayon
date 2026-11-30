@@ -33,8 +33,8 @@ modules:
       - install -Dm644 ${FLATPAK_ID}.appdata.xml -t ${FLATPAK_DEST}/share/appdata
     sources:
       - type: archive
-        url: https://github.com/RetGal/Dayon/releases/download/v19.0.1/dayon.19.0.1.tgz
-        sha256: fd30a0cdfa1a15c5af9b0720787f557a44ff3c4a5a86209cc48c8c89785dbcbf
+        url: https://github.com/RetGal/Dayon/releases/download/v19.0.2/dayon.19.0.2.tgz
+        sha256: 3041beaea23fd8379c9f3901a920b4571875340fd1e3591446fbc24f8a6d20e2
       - type: file
         path: io.github.retgal.Dayon.appdata.xml
       - type: file
